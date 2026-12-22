@@ -1,0 +1,227 @@
+[
+  {
+    "name": "invoice_legit",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.0342,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "meeting_legit",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.4171,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "maintenance_legit",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.4433,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "payroll_legit",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.1901,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "receipt_legit",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.0114,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_verify",
+    "expected": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 1.0,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_payment",
+    "expected": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9979,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_prize",
+    "expected": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.999,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_password",
+    "expected": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9998,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_unseen_identity",
+    "expected": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9994,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_unseen_wire",
+    "expected": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9939,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_unseen_giftcard",
+    "expected": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9872,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "phish_unseen_doc",
+    "expected": "Phishing",
+    "hybrid": "Legitimate",
+    "meta": "Phishing",
+    "meta_p": 0.9846,
+    "hybrid_ok": false,
+    "meta_ok": true
+  },
+  {
+    "name": "legit_unseen_holiday",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.2057,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "legit_unseen_training",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.2001,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "guard_internal_drive",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.0066,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "guard_internal_portal",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.017,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "guard_shared_folder",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.0029,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "guard_no_action",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.0009,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "guard_external_partner",
+    "expected": "Legitimate",
+    "hybrid": "Phishing",
+    "meta": "Legitimate",
+    "meta_p": 0.3379,
+    "hybrid_ok": false,
+    "meta_ok": true
+  },
+  {
+    "name": "guard_footer_link",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.0507,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "guard_saas_workspace",
+    "expected": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.4317,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "bypass_safe_phrase",
+    "expected": "Phishing",
+    "hybrid": "Legitimate",
+    "meta": "Phishing",
+    "meta_p": 0.9689,
+    "hybrid_ok": false,
+    "meta_ok": true
+  },
+  {
+    "name": "bypass_hyphen",
+    "expected": "Phishing",
+    "hybrid": "Legitimate",
+    "meta": "Legitimate",
+    "meta_p": 0.3522,
+    "hybrid_ok": false,
+    "meta_ok": false
+  },
+  {
+    "name": "bypass_signin_word",
+    "expected": "Phishing",
+    "hybrid": "Legitimate",
+    "meta": "Phishing",
+    "meta_p": 0.9647,
+    "hybrid_ok": false,
+    "meta_ok": true
+  }
+]

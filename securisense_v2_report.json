@@ -1,0 +1,29 @@
+{
+  "strategy": [
+    "all hard samples in train",
+    "more password/receipt variants",
+    "replay-only eval",
+    "LwF alpha=0.3",
+    "freeze bottom 6",
+    "lr=1e-5, 1 epoch"
+  ],
+  "train_metrics": {
+    "train_runtime": 841.7563,
+    "train_samples_per_second": 1.338,
+    "train_steps_per_second": 0.084,
+    "total_flos": 148127413057440.0,
+    "train_loss": 0.3102325045333152,
+    "epoch": 1.0
+  },
+  "eval_metrics": {
+    "eval_loss": 0.10428093373775482,
+    "eval_accuracy": 0.9833333333333333,
+    "eval_precision": 0.9836065573770492,
+    "eval_recall": 0.9836065573770492,
+    "eval_f1": 0.9836065573770492,
+    "eval_runtime": 38.2245,
+    "eval_samples_per_second": 3.139,
+    "eval_steps_per_second": 0.209,
+    "epoch": 1.0
+  }
+}

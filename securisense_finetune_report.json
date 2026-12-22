@@ -1,0 +1,130 @@
+{
+  "strategy": [
+    "replay",
+    "LwF distillation (alpha=0.5, T=2)",
+    "freeze bottom 6 layers",
+    "lr=1e-5, 1 epoch",
+    "best checkpoint on mixed eval"
+  ],
+  "train_metrics": {
+    "train_runtime": 890.36,
+    "train_samples_per_second": 1.253,
+    "train_steps_per_second": 0.079,
+    "total_flos": 146524080063840.0,
+    "train_loss": 0.28743174586977277,
+    "epoch": 1.0
+  },
+  "eval_metrics": {
+    "eval_loss": 0.22167493402957916,
+    "eval_accuracy": 0.967741935483871,
+    "eval_precision": 1.0,
+    "eval_recall": 0.9285714285714286,
+    "eval_f1": 0.9629629629629629,
+    "eval_runtime": 41.7828,
+    "eval_samples_per_second": 2.968,
+    "eval_steps_per_second": 0.191,
+    "epoch": 1.0
+  },
+  "comparison": {
+    "invoice_legit": {
+      "teacher": {
+        "label": "Phishing",
+        "score": 0.9991
+      },
+      "student": {
+        "label": "Legitimate",
+        "score": 0.9764
+      }
+    },
+    "meeting_legit": {
+      "teacher": {
+        "label": "Legitimate",
+        "score": 1.0
+      },
+      "student": {
+        "label": "Legitimate",
+        "score": 1.0
+      }
+    },
+    "maintenance_legit": {
+      "teacher": {
+        "label": "Legitimate",
+        "score": 1.0
+      },
+      "student": {
+        "label": "Legitimate",
+        "score": 1.0
+      }
+    },
+    "payroll_legit": {
+      "teacher": {
+        "label": "Legitimate",
+        "score": 1.0
+      },
+      "student": {
+        "label": "Legitimate",
+        "score": 1.0
+      }
+    },
+    "phish_verify": {
+      "teacher": {
+        "label": "Phishing",
+        "score": 1.0
+      },
+      "student": {
+        "label": "Phishing",
+        "score": 1.0
+      }
+    },
+    "phish_payment": {
+      "teacher": {
+        "label": "Phishing",
+        "score": 0.9999
+      },
+      "student": {
+        "label": "Phishing",
+        "score": 0.9993
+      }
+    },
+    "phish_prize": {
+      "teacher": {
+        "label": "Phishing",
+        "score": 0.9999
+      },
+      "student": {
+        "label": "Phishing",
+        "score": 0.9996
+      }
+    },
+    "phish_password": {
+      "teacher": {
+        "label": "Phishing",
+        "score": 0.966
+      },
+      "student": {
+        "label": "Legitimate",
+        "score": 0.8533
+      }
+    },
+    "replay_legit": {
+      "teacher": {
+        "label": "Legitimate",
+        "score": 0.9999
+      },
+      "student": {
+        "label": "Legitimate",
+        "score": 1.0
+      }
+    },
+    "replay_phish": {
+      "teacher": {
+        "label": "Phishing",
+        "score": 1.0
+      },
+      "student": {
+        "label": "Phishing",
+        "score": 1.0
+      }
+    }
+  }
+}

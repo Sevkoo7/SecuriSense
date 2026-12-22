@@ -1,0 +1,17 @@
+{
+  "dataset": "zefang-liu/phishing-email-dataset (sampled) + targeted SAFE simulations",
+  "n_total": 721,
+  "n_phish": 361,
+  "n_legit": 360,
+  "n_targeted": 21,
+  "cv_f1_mean": 0.9596303089589957,
+  "cv_f1": [
+    0.9655172413793104,
+    0.9517241379310345,
+    0.9583333333333334,
+    0.9722222222222222,
+    0.950354609929078
+  ],
+  "cv_acc_mean": 0.9597701149425287,
+  "excluded_suite_texts": 15
+}

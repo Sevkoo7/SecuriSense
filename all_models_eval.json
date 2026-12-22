@@ -1,0 +1,137 @@
+[
+  {
+    "name": "invoice_legit",
+    "expected": "Legitimate",
+    "teacher": "Phishing",
+    "v1": "Legitimate",
+    "v2": "Phishing",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  },
+  {
+    "name": "meeting_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "v1": "Legitimate",
+    "v2": "Legitimate",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  },
+  {
+    "name": "maintenance_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "v1": "Legitimate",
+    "v2": "Legitimate",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  },
+  {
+    "name": "payroll_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "v1": "Legitimate",
+    "v2": "Legitimate",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  },
+  {
+    "name": "receipt_legit",
+    "expected": "Legitimate",
+    "teacher": "Phishing",
+    "v1": "Phishing",
+    "v2": "Phishing",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  },
+  {
+    "name": "phish_verify",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "v1": "Phishing",
+    "v2": "Phishing",
+    "hybrid_v1": "Phishing",
+    "hybrid_v2": "Phishing"
+  },
+  {
+    "name": "phish_payment",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "v1": "Phishing",
+    "v2": "Phishing",
+    "hybrid_v1": "Phishing",
+    "hybrid_v2": "Phishing"
+  },
+  {
+    "name": "phish_prize",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "v1": "Phishing",
+    "v2": "Phishing",
+    "hybrid_v1": "Phishing",
+    "hybrid_v2": "Phishing"
+  },
+  {
+    "name": "phish_password",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "v1": "Legitimate",
+    "v2": "Legitimate",
+    "hybrid_v1": "Phishing",
+    "hybrid_v2": "Phishing"
+  },
+  {
+    "name": "phish_unseen_identity",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "v1": "Phishing",
+    "v2": "Phishing",
+    "hybrid_v1": "Phishing",
+    "hybrid_v2": "Phishing"
+  },
+  {
+    "name": "phish_unseen_wire",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "v1": "Phishing",
+    "v2": "Phishing",
+    "hybrid_v1": "Phishing",
+    "hybrid_v2": "Phishing"
+  },
+  {
+    "name": "phish_unseen_giftcard",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "v1": "Phishing",
+    "v2": "Legitimate",
+    "hybrid_v1": "Phishing",
+    "hybrid_v2": "Phishing"
+  },
+  {
+    "name": "phish_unseen_doc",
+    "expected": "Phishing",
+    "teacher": "Legitimate",
+    "v1": "Legitimate",
+    "v2": "Legitimate",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  },
+  {
+    "name": "legit_unseen_holiday",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "v1": "Legitimate",
+    "v2": "Legitimate",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  },
+  {
+    "name": "legit_unseen_training",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "v1": "Legitimate",
+    "v2": "Legitimate",
+    "hybrid_v1": "Legitimate",
+    "hybrid_v2": "Legitimate"
+  }
+]

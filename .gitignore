@@ -1,0 +1,22 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Training checkpoints / optimizer states (dapat dibuat ulang dari skrip train)
+train-output/
+train-output-*/
+optimizer.pt
+
+# Dataset cache (tidak diunggah sesuai permintaan)
+hf-cache/datasets/
+hf-cache/hub/datasets/
+hf-cache/datasets--*/
+hf-cache/zefang-liu___*/
+hf-cache/puyang2025___*/
+hf-cache/xet/
+hf-cache/.locks/
+hf-cache/.agent_harnesses.json
+hf-cache/CACHEDIR.TAG
+*.incomplete
+*.lock

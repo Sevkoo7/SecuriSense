@@ -1,0 +1,32 @@
+{
+  "dataset": "puyang2025/seven-phishing-email-datasets",
+  "n_per_class": 800,
+  "teacher_clone": "D:\\phishing-email-ai\\clone-dashboard-teacher",
+  "student_clone": "D:\\phishing-email-ai\\clone-dashboard-student-v1",
+  "strategy": [
+    "new 7-source dataset",
+    "hard replay",
+    "LwF alpha=0.5",
+    "freeze bottom 6",
+    "lr=1e-5, 1 epoch"
+  ],
+  "train_metrics": {
+    "train_runtime": 1124.5557,
+    "train_samples_per_second": 1.297,
+    "train_steps_per_second": 0.082,
+    "total_flos": 191766848255040.0,
+    "train_loss": 0.6721889660390012,
+    "epoch": 1.0
+  },
+  "eval_metrics": {
+    "eval_loss": 0.2618896961212158,
+    "eval_accuracy": 0.9567901234567902,
+    "eval_precision": 0.9875,
+    "eval_recall": 0.9294117647058824,
+    "eval_f1": 0.9575757575757575,
+    "eval_runtime": 52.4555,
+    "eval_samples_per_second": 3.088,
+    "eval_steps_per_second": 0.21,
+    "epoch": 1.0
+  }
+}

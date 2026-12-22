@@ -1,0 +1,197 @@
+[
+  {
+    "name": "invoice_legit",
+    "expected": "Legitimate",
+    "teacher": "Phishing",
+    "student": "Legitimate",
+    "hybrid_A": "Legitimate",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": false,
+      "urgency": false,
+      "safe": true
+    }
+  },
+  {
+    "name": "meeting_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid_A": "Legitimate",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": false,
+      "urgency": true,
+      "safe": true
+    }
+  },
+  {
+    "name": "maintenance_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid_A": "Legitimate",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": false,
+      "urgency": false,
+      "safe": true
+    }
+  },
+  {
+    "name": "payroll_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid_A": "Legitimate",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": false,
+      "urgency": true,
+      "safe": true
+    }
+  },
+  {
+    "name": "receipt_legit",
+    "expected": "Legitimate",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": false,
+      "urgency": false,
+      "safe": true
+    }
+  },
+  {
+    "name": "phish_verify",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Phishing",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "phish_payment",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Phishing",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "phish_prize",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Phishing",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "phish_password",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Legitimate",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Phishing",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "phish_unseen_identity",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Phishing",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "phish_unseen_wire",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Phishing",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "phish_unseen_giftcard",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid_A": "Phishing",
+    "hybrid_B": "Phishing",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "phish_unseen_doc",
+    "expected": "Phishing",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid_A": "Legitimate",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": true,
+      "urgency": true,
+      "safe": false
+    }
+  },
+  {
+    "name": "legit_unseen_holiday",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid_A": "Legitimate",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": false,
+      "urgency": false,
+      "safe": false
+    }
+  },
+  {
+    "name": "legit_unseen_training",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid_A": "Legitimate",
+    "hybrid_B": "Legitimate",
+    "signals": {
+      "url": false,
+      "urgency": false,
+      "safe": false
+    }
+  }
+]

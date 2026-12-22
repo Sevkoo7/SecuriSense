@@ -1,0 +1,23 @@
+{
+  "model": "logistic regression on hybrid outputs + text signals",
+  "n_train": 56,
+  "cv_f1_mean": 0.8774825174825175,
+  "coefficients": {
+    "teacher_p": 0.01004959247358021,
+    "student_p": 0.11522329468453839,
+    "teacher_phish": 0.0029043433849192915,
+    "student_phish": 0.10616309902305898,
+    "hybrid_phish": 0.06567226956848853,
+    "url": 0.45397643306923346,
+    "doc": -0.12276019357157106,
+    "signin": 0.1446515694633289,
+    "internal": -0.08119794815151393,
+    "urgency_n": 0.7673813103093318,
+    "safe_n": -1.4387332012141898,
+    "doc_signin": 0.07879546159524878,
+    "doc_signin_url": 0.07879546159524878,
+    "url_urgency": 1.401809237448008,
+    "internal_no_urgency": -0.08119794815151393,
+    "length": 0.7822841331580862
+  }
+}

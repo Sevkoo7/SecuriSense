@@ -1,0 +1,211 @@
+[
+  {
+    "name": "invoice_legit",
+    "expected": "Legitimate",
+    "teacher": "Phishing",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "meeting_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "maintenance_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "payroll_legit",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "receipt_legit",
+    "expected": "Legitimate",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_verify",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "with_rule": "Phishing",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_payment",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "with_rule": "Phishing",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_prize",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "with_rule": "Phishing",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_password",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Legitimate",
+    "hybrid": "Phishing",
+    "with_rule": "Phishing",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_unseen_identity",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "with_rule": "Phishing",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_unseen_wire",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "with_rule": "Phishing",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_unseen_giftcard",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "with_rule": "Phishing",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "phish_unseen_doc",
+    "expected": "Phishing",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Phishing",
+    "rule_fired": true,
+    "correct_base": false,
+    "correct_rule": true
+  },
+  {
+    "name": "legit_unseen_holiday",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "legit_unseen_training",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "guard_internal_drive",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "guard_internal_portal",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "guard_shared_folder",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  },
+  {
+    "name": "guard_no_action",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "with_rule": "Legitimate",
+    "rule_fired": false,
+    "correct_base": true,
+    "correct_rule": true
+  }
+]

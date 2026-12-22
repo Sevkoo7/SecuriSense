@@ -1,0 +1,21 @@
+{
+  "train": {
+    "train_runtime": 2136.3304,
+    "train_samples_per_second": 1.801,
+    "train_steps_per_second": 0.113,
+    "total_flos": 254867275014144.0,
+    "train_loss": 0.08506797869836004,
+    "epoch": 2.0
+  },
+  "eval": {
+    "eval_loss": 0.051812946796417236,
+    "eval_accuracy": 0.9854469854469855,
+    "eval_precision": 0.995575221238938,
+    "eval_recall": 0.974025974025974,
+    "eval_f1": 0.9846827133479212,
+    "eval_runtime": 37.96,
+    "eval_samples_per_second": 12.671,
+    "eval_steps_per_second": 0.817,
+    "epoch": 2.0
+  }
+}

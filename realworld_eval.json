@@ -1,0 +1,112 @@
+[
+  {
+    "name": "rw_qr_mfa_reauth",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9996,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_hr_bonus_qr",
+    "expected": "Phishing",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Phishing",
+    "meta_p": 0.9481,
+    "hybrid_ok": false,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_voicemail_listen",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Legitimate",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9993,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_docusign_benefits",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9999,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_onedrive_invoice",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.8891,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_shipping_reschedule",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9999,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_bank_detail_change",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9982,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_fax_secure",
+    "expected": "Phishing",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9973,
+    "hybrid_ok": true,
+    "meta_ok": true
+  },
+  {
+    "name": "rw_legit_password_reset_confirm",
+    "expected": "Legitimate",
+    "teacher": "Phishing",
+    "student": "Phishing",
+    "hybrid": "Phishing",
+    "meta": "Phishing",
+    "meta_p": 0.9753,
+    "hybrid_ok": false,
+    "meta_ok": false
+  },
+  {
+    "name": "rw_legit_newsletter",
+    "expected": "Legitimate",
+    "teacher": "Legitimate",
+    "student": "Legitimate",
+    "hybrid": "Legitimate",
+    "meta": "Phishing",
+    "meta_p": 0.7705,
+    "hybrid_ok": true,
+    "meta_ok": false
+  }
+]
